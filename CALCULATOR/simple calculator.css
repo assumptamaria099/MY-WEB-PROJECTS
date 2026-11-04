@@ -1,0 +1,72 @@
+/* Remove default spacing*/
+body{
+    background-color:white;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 5px solid;
+    border-radius: 20px;
+    width: 300px; 
+    height: 600px;
+    margin: auto;
+}
+.calculator{
+    background-color:black;
+    border-radius: 35px;
+    width: 300px;
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.welcome{
+    background-color: white;
+    color: black;
+    text-align: center;
+    font-size: 24px;
+    border-radius: 5px solid;
+    margin-bottom: 30px;
+    padding: 10px;
+}
+.display{
+    text-align: right;
+    padding: 20px;
+    color:black;
+    font-size: 20px;
+    height: 10px;
+    margin-bottom: 20px;
+}
+.buttons button{
+    width: 66.5px;
+    height: 65.8px;
+    border-radius: 50px;
+    font-weight: 700;
+}
+button{
+    border: none;
+    border-radius: 50%;
+    background-color:black;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.function{
+    background-color: grey;
+    color: black;
+}
+.operator{
+    background-color: orange;
+    color: white;
+}
+.button:active{
+    transform: scale(0.95);
+}
+.button:hover{
+    transform: scale(1.05);
+}
+
+
+
