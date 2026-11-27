@@ -1,5 +1,5 @@
 /* Remove default spacing*/
-#calculator{
+body{
     background-color:white;
     color: black;
     display: flex;
