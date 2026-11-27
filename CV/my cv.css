@@ -1,0 +1,45 @@
+h1{
+    background-color: maroon;
+    color: white;
+    border-radius: 50px;
+    padding: 20px 20px;
+    font-size: xx-large;
+    font-weight: 400;
+}
+h3{
+    background-color: red;
+    color: white;
+    border-radius: 100px;
+    display: flex;
+    flex-wrap:wrap ;
+    padding: 10px 10px;
+    font-size: x-large;
+}
+p{
+    font-weight: 200;
+    font-size: x-large;
+
+}
+tr{
+    font-size: medium;
+    font-weight: 100;
+    border:50px;
+    padding: 20px 20px;
+}
+ol{
+    font-weight: 200;
+    font-size: x-large;
+}
+.jpg{
+    border-radius: 50px;
+    box-sizing: border-box;
+    display: flex;
+}
+.div1{
+    display: flex;
+
+}
+.div2{
+    text-align: right;
+
+}
