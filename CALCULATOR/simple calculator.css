@@ -1,64 +1,59 @@
-h2 {
-    color: blue;
-    text-decoration: green underline;
-    padding-left: 30px;
-}
-
-.Cyrus {
-    color: yellow;
-    text-decoration: blue;
-    font-size: 50px;
-}
-
-.style {
-    color: red;
-    text-decoration: brown dashed;
-    font-size: 20px;
-}
-
-#shape {
-    width: 250px;
-    height: 250px;
+.shape1 {
     border-radius: 50%;
-    background-color: yellowgreen;
-}
-
-.Main-div {
-    display:flex ;
-    gap: 100px;
-    border: red solid 2px;
-    padding: 20px;
-}
-
-.first-div {
-    border: yellow solid 10px;
-    flex: 1;
-    padding: 15px;
-    min-width: 250px;
-    background-color: lightblue;
-}
-
-.Second-div {
-    border:maroon solid 20px;
-    flex: 1;
-    padding: 25px;
-    
-}
-
-.Third-div {
-    border: tomato solid 2px;
-    flex: 1;
-    padding: 15px;
-    min-width: 250px;
-}
-.links{
+    background-color: darkgray;
+    width: 50px;
+    height: 50px;
     display: flex;
-    justify-content: space-around;
-    border: blue solid 3px;
-     list-style-type: none;
-     background-color: blue;
-     color: aqua;
+    justify-content: center;
+    align-items: center;
+    color: black;
 }
+
+.shape2 {
+    border-radius: 50%;
+    background-color: #333;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.shape3 {
+    border-radius: 50%;
+    background-color: orange;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.calculator{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    width: 250px;
+    background-color: black;
+    padding: 70px;
+    border-radius: 50px;
+
+}
+
+.welcome{
+    width: 100%;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+}
+
+
 
 
 
