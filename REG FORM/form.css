@@ -1,5 +1,8 @@
-.body{
-    background-color: blue;
-    color: white;
-    align-content: space-between;
-}
+.design{
+      background-color:aqua;
+      width: 340px;
+      padding:50px;
+      align-items: center;
+
+    }
+
