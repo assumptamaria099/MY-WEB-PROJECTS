@@ -1,72 +1,65 @@
-/* Remove default spacing*/
-body{
-    background-color:white;
-    color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: Arial, Helvetica, sans-serif;
-    border: 5px solid;
-    border-radius: 20px;
-    width: 300px; 
-    height: 600px;
-    margin: auto;
+h2 {
+    color: blue;
+    text-decoration: green underline;
+    padding-left: 30px;
 }
-.calculator{
-    background-color:black;
-    border-radius: 35px;
-    width: 300px;
-    padding: 25px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
+
+.Cyrus {
+    color: yellow;
+    text-decoration: blue;
+    font-size: 50px;
 }
-.welcome{
-    background-color: white;
-    color: black;
-    text-align: center;
-    font-size: 24px;
-    border-radius: 5px solid;
-    margin-bottom: 30px;
-    padding: 10px;
-}
-.display{
-    text-align: right;
-    padding: 20px;
-    color:black;
+
+.style {
+    color: red;
+    text-decoration: brown dashed;
     font-size: 20px;
-    height: 10px;
-    margin-bottom: 20px;
 }
-.buttons button{
-    width: 66.5px;
-    height: 65.8px;
-    border-radius: 50px;
-    font-weight: 700;
-}
-button{
-    border: none;
+
+#shape {
+    width: 250px;
+    height: 250px;
     border-radius: 50%;
-    background-color:black;
-    color: white;
-    font-size: 30px;
-    cursor: pointer;
-    transition: 0.2s;
+    background-color: yellowgreen;
 }
-.function{
-    background-color: grey;
-    color: black;
+
+.Main-div {
+    display:flex ;
+    gap: 100px;
+    border: red solid 2px;
+    padding: 20px;
 }
-.operator{
-    background-color: orange;
-    color: white;
+
+.first-div {
+    border: yellow solid 10px;
+    flex: 1;
+    padding: 15px;
+    min-width: 250px;
+    background-color: lightblue;
 }
-.button:active{
-    transform: scale(0.95);
+
+.Second-div {
+    border:maroon solid 20px;
+    flex: 1;
+    padding: 25px;
+    
 }
-.button:hover{
-    transform: scale(1.05);
+
+.Third-div {
+    border: tomato solid 2px;
+    flex: 1;
+    padding: 15px;
+    min-width: 250px;
+}
+.links{
+    display: flex;
+    justify-content: space-around;
+    border: blue solid 3px;
+     list-style-type: none;
+     background-color: blue;
+     color: aqua;
 }
 
 
 
+    
